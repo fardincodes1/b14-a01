@@ -1,0 +1,437 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #2e2d2d;
+  background: white;
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  background: white;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px grey;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+}
+
+.logo img {
+  width: 140px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: #5e5d5d;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #2b58f9;
+}
+
+.btn {
+  background: #2d5cff;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1b46d8;
+}
+
+.hero {
+  background: url("./images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+}
+
+.hero-container {
+  background: rgba(9, 9, 9, 0.62);
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 760px;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 70px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.hero h1 em {
+  font-style: italic;
+}
+
+.hero p {
+  font-size: 19px;
+  color: #ddd;
+  margin-bottom: 35px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #2d5cff;
+  color: white;
+  padding: 15px 34px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #1f47d8;
+}
+
+.speakers {
+  padding: 90px 0;
+}
+
+.speakers h2 {
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 55px;
+}
+
+.speaker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+  height: 290px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 22px;
+}
+
+.card-content span {
+  color: #2d5cff;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.card-content h3 {
+  margin: 10px 0 6px;
+  font-size: 26px;
+}
+
+.card-content p {
+  color: #666;
+}
+
+.pricing {
+  padding: 40px 0 90px;
+}
+
+.pricing h2 {
+  text-align: center;
+  font-size: 48px;
+}
+
+.sub-title {
+  text-align: center;
+  color: #777;
+  margin: 12px 0 50px;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.price-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 35px;
+}
+
+.price-card h4 {
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.price-card h3 {
+  font-size: 48px;
+  margin-bottom: 6px;
+}
+
+.price-card p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.price-card ul {
+  margin-bottom: 35px;
+}
+
+.price-card li {
+  margin-bottom: 15px;
+  position: relative;
+  padding-left: 18px;
+}
+
+.price-card li::before {
+  content: "•";
+  color: #2d5cff;
+  position: absolute;
+  left: 0;
+}
+
+.active {
+  background: #0f172a;
+  color: white;
+  transform: scale(1.04);
+}
+
+.active p {
+  color: #d4d4d4;
+}
+
+.outline-btn {
+  display: block;
+  text-align: center;
+  border: 2px solid #2d5cff;
+  color: #2d5cff;
+  padding: 13px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.outline-btn:hover {
+  background: #2d5cff;
+  color: white;
+}
+
+footer {
+  background: #0f172a;
+  color: white;
+  margin-top: 80px;
+  padding: 50px 0 25px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.footer-top img {
+  width: 150px;
+}
+
+.socials {
+  display: flex;
+  gap: 20px;
+}
+
+.socials a {
+  color: white;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #2d5cff;
+}
+
+footer hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-bottom: 20px;
+}
+
+.all-rights {
+  text-align: center;
+  color: #bbb;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  .speaker-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .price-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .active {
+    transform: none;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+/* Ai made part */
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 40px 20px;
+  color: #333333;
+}
+
+/* Tracks Section Layout */
+.tracks-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #000000;
+}
+
+.section-subtitle {
+  font-size: 16px;
+  color: #666666;
+  margin-bottom: 40px;
+}
+
+/* 3-Column Grid for AI Tracks */
+.tracks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+/* Track Card Styling */
+.track-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: left;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.track-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Accent Badge / Tags */
+.track-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.badge-ai {
+  background-color: #eff6ff;
+  color: #2563eb;
+}
+.badge-infra {
+  background-color: #ecfdf5;
+  color: #059669;
+}
+.badge-safety {
+  background-color: #fdf2f8;
+  color: #db2777;
+}
+
+.track-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  color: #111827;
+}
+
+.track-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4b5563;
+  margin: 0;
+}
